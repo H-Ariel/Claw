@@ -1,0 +1,397 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{4bb7caf0-a080-42db-8e14-091cc6ae935d}</ProjectGuid>
+    <RootNamespace>NewClaw</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+    <ProjectName>MyClaw</ProjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <OutDir>$(SolutionDir)\bin\$(Configuration)-$(Platform)\</OutDir>
+    <IntDir>$(SolutionDir)\obj\$(Configuration)-$(Platform)\$(ProjectName)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <OutDir>$(SolutionDir)\bin\$(Configuration)-$(Platform)\</OutDir>
+    <IntDir>$(SolutionDir)\obj\$(Configuration)-$(Platform)\$(ProjectName)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <OutDir>$(SolutionDir)\bin\$(Configuration)-$(Platform)\</OutDir>
+    <IntDir>$(SolutionDir)\obj\$(Configuration)-$(Platform)\$(ProjectName)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <OutDir>$(SolutionDir)\bin\$(Configuration)-$(Platform)\</OutDir>
+    <IntDir>$(SolutionDir)\obj\$(Configuration)-$(Platform)\$(ProjectName)\</IntDir>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalIncludeDirectories>$(SolutionDir);$(ProjectDir)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalIncludeDirectories>$(SolutionDir);$(ProjectDir)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalIncludeDirectories>$(SolutionDir);$(ProjectDir)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalIncludeDirectories>$(SolutionDir);$(ProjectDir)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\GameEngine\GameEngine.vcxproj">
+      <Project>{350b3fe6-56ca-4632-b60b-678edeb82c72}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\RezParser\RezParser.vcxproj">
+      <Project>{edca5b0a-5920-44df-a406-56b83b281554}</Project>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="LevelEngine\Enemies\Bosses\Aquatis\AquatisCrack.cpp" />
+    <ClCompile Include="LevelEngine\Enemies\Bosses\Aquatis\AquatisStalactite.cpp" />
+    <ClCompile Include="LevelEngine\Enemies\Bosses\Aquatis\AquatisTentacle.cpp" />
+    <ClCompile Include="LevelEngine\Enemies\Bosses\BaseBoss.cpp" />
+    <ClCompile Include="LevelEngine\Enemies\PunkRat.cpp" />
+    <ClCompile Include="LevelEngine\Objects\Cannons\SkullCannon.cpp" />
+    <ClCompile Include="LevelEngine\Objects\Cannons\TowerCannon.cpp" />
+    <ClCompile Include="LevelEngine\Objects\Elevators\PathElevator.cpp" />
+    <ClCompile Include="LevelEngine\Objects\Elevators\StartElevator.cpp" />
+    <ClCompile Include="LevelEngine\Objects\Elevators\TriggerElevator.cpp" />
+    <ClCompile Include="LevelEngine\InputController.cpp" />
+    <ClCompile Include="LevelEngine\Objects\Player\Inventory.cpp" />
+    <ClCompile Include="LevelEngine\Objects\Player\InvincibilityComponent.cpp" />
+    <ClCompile Include="LevelEngine\Objects\Projectiles\CrabBomb.cpp" />
+    <ClCompile Include="LevelEngine\Objects\Projectiles\LavahandProjectile.cpp" />
+    <ClCompile Include="LevelEngine\Objects\Projectiles\MercatTridentProjectile.cpp" />
+    <ClCompile Include="LevelEngine\Objects\Projectiles\RatBomb.cpp" />
+    <ClCompile Include="LevelEngine\Objects\Projectiles\SirenScream.cpp" />
+    <ClCompile Include="ScreenEngines\AdaptiveImage.cpp" />
+    <ClCompile Include="ScreenEngines\LevelEndEngine\LevelEndEngineState.cpp" />
+    <ClCompile Include="LevelEngine\ActionPlane.cpp" />
+    <ClCompile Include="AssetsManagers\AnimationsManager.cpp" />
+    <ClCompile Include="AssetsManagers\AssetsManager.cpp" />
+    <ClCompile Include="AssetsManagers\PathManager.cpp" />
+    <ClCompile Include="LevelEngine\CheatsManager.cpp" />
+    <ClCompile Include="LevelEngine\ClawLevelEngine.cpp" />
+    <ClCompile Include="LevelEngine\ClawLevelEngineState.cpp" />
+    <ClCompile Include="LevelEngine\Enemies\BaseEnemy.cpp" />
+    <ClCompile Include="LevelEngine\Enemies\BearSailor.cpp" />
+    <ClCompile Include="LevelEngine\Enemies\Bosses\Aquatis\Aquatis.cpp" />
+    <ClCompile Include="LevelEngine\Enemies\Bosses\Gabriel\DeadGabriel.cpp" />
+    <ClCompile Include="LevelEngine\Enemies\Bosses\Gabriel\GabrielBomb.cpp" />
+    <ClCompile Include="LevelEngine\Enemies\Bosses\Gabriel\GabrielRedTailPirate.cpp" />
+    <ClCompile Include="LevelEngine\Enemies\Bosses\LordOmar\LordOmarProjectile.cpp" />
+    <ClCompile Include="LevelEngine\Enemies\Bosses\LordOmar\LordOmarShield.cpp" />
+    <ClCompile Include="LevelEngine\Enemies\Bosses\Marrow\MarrowStates.cpp" />
+    <ClCompile Include="LevelEngine\Enemies\Chameleon.cpp" />
+    <ClCompile Include="LevelEngine\Enemies\CrazyHook.cpp" />
+    <ClCompile Include="LevelEngine\Enemies\CutThroat.cpp" />
+    <ClCompile Include="LevelEngine\Enemies\EnemyTools.cpp" />
+    <ClCompile Include="LevelEngine\Enemies\Fish.cpp" />
+    <ClCompile Include="LevelEngine\Enemies\Bosses\Gabriel\Gabriel.cpp" />
+    <ClCompile Include="LevelEngine\Enemies\HermitCrab.cpp" />
+    <ClCompile Include="LevelEngine\Enemies\Bosses\Katherine.cpp" />
+    <ClCompile Include="LevelEngine\Enemies\Bosses\LeRauxe.cpp" />
+    <ClCompile Include="LevelEngine\Enemies\Bosses\LordOmar\LordOmar.cpp" />
+    <ClCompile Include="LevelEngine\Enemies\Bosses\Marrow\Marrow.cpp" />
+    <ClCompile Include="LevelEngine\Enemies\Mercat.cpp" />
+    <ClCompile Include="LevelEngine\Enemies\Officer.cpp" />
+    <ClCompile Include="LevelEngine\Enemies\PegLeg.cpp" />
+    <ClCompile Include="LevelEngine\Enemies\Rat.cpp" />
+    <ClCompile Include="LevelEngine\Enemies\Bosses\RedTail.cpp" />
+    <ClCompile Include="LevelEngine\Enemies\RedTailPirate.cpp" />
+    <ClCompile Include="LevelEngine\Enemies\RobberThief.cpp" />
+    <ClCompile Include="LevelEngine\Enemies\Seagull.cpp" />
+    <ClCompile Include="LevelEngine\Enemies\Siren.cpp" />
+    <ClCompile Include="LevelEngine\Enemies\Soldier.cpp" />
+    <ClCompile Include="LevelEngine\Enemies\TigerGuard.cpp" />
+    <ClCompile Include="LevelEngine\Enemies\TownGuard.cpp" />
+    <ClCompile Include="LevelEngine\Enemies\Bosses\Wolvington.cpp" />
+    <ClCompile Include="GameMainApp.cpp" />
+    <ClCompile Include="LevelEngine\GlobalObjects.cpp" />
+    <ClCompile Include="LevelEngine\LevelHUD.cpp" />
+    <ClCompile Include="LevelEngine\LevelPlane.cpp" />
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="ScreenEngines\CreditsEngine.cpp" />
+    <ClCompile Include="ScreenEngines\MenuEngine\HierarchicalMenu.cpp" />
+    <ClCompile Include="ScreenEngines\LevelEndEngine\LevelEndEngine.cpp" />
+    <ClCompile Include="LevelEngine\Objects\Player\PowerupSparkles.cpp" />
+    <ClCompile Include="ScreenEngines\LevelLoadingEngine.cpp" />
+    <ClCompile Include="ScreenEngines\BackgroundImage.cpp" />
+    <ClCompile Include="ScreenEngines\MenuEngine\MenuEngine.cpp" />
+    <ClCompile Include="ScreenEngines\MenuEngine\MenuItem.cpp" />
+    <ClCompile Include="ScreenEngines\MenuEngine\MenuSlider.cpp" />
+    <ClCompile Include="ScreenEngines\OpeningScreenEngine.cpp" />
+    <ClCompile Include="ScreenEngines\ScreenEngine.cpp" />
+    <ClCompile Include="LevelEngine\LevelObjectsFactory.cpp" />
+    <ClCompile Include="LevelEngine\Objects\ActionPlaneMessage.cpp" />
+    <ClCompile Include="LevelEngine\Objects\AmbientSound.cpp" />
+    <ClCompile Include="LevelEngine\Objects\BaseCharacter.cpp" />
+    <ClCompile Include="LevelEngine\Objects\BasePlaneObject.cpp" />
+    <ClCompile Include="LevelEngine\Objects\Cannons\Cannon.cpp" />
+    <ClCompile Include="LevelEngine\Objects\Checkpoint.cpp" />
+    <ClCompile Include="LevelEngine\Objects\Projectiles\ClawProjectile.cpp" />
+    <ClCompile Include="LevelEngine\Objects\ConveyorBelt.cpp" />
+    <ClCompile Include="LevelEngine\Objects\CrabNest.cpp" />
+    <ClCompile Include="LevelEngine\Objects\Crate.cpp" />
+    <ClCompile Include="LevelEngine\Objects\DoNothing.cpp" />
+    <ClCompile Include="LevelEngine\Objects\Elevators\Elevator.cpp" />
+    <ClCompile Include="LevelEngine\Objects\FloorSpike.cpp" />
+    <ClCompile Include="LevelEngine\Objects\GooVent.cpp" />
+    <ClCompile Include="LevelEngine\Objects\GroundBlower.cpp" />
+    <ClCompile Include="LevelEngine\Objects\Item.cpp" />
+    <ClCompile Include="LevelEngine\Objects\Laser.cpp" />
+    <ClCompile Include="LevelEngine\Objects\LavaHand.cpp" />
+    <ClCompile Include="LevelEngine\Objects\LavaMouth.cpp" />
+    <ClCompile Include="LevelEngine\Objects\OneTimeAnimation.cpp" />
+    <ClCompile Include="LevelEngine\Objects\Pegs.cpp" />
+    <ClCompile Include="LevelEngine\Objects\Player\Player.cpp" />
+    <ClCompile Include="LevelEngine\Objects\PowderKeg.cpp" />
+    <ClCompile Include="LevelEngine\Objects\Projectiles\Projectile.cpp" />
+    <ClCompile Include="LevelEngine\Objects\Rope.cpp" />
+    <ClCompile Include="LevelEngine\Objects\SoundTrigger.cpp" />
+    <ClCompile Include="LevelEngine\Objects\SpringBoard.cpp" />
+    <ClCompile Include="LevelEngine\Objects\Stalactite.cpp" />
+    <ClCompile Include="LevelEngine\Objects\Statue.cpp" />
+    <ClCompile Include="LevelEngine\Objects\TProjectilesShooter.cpp" />
+    <ClCompile Include="LevelEngine\Physics\PhysicsManager.cpp" />
+    <ClCompile Include="LevelEngine\Physics\QuadTree.cpp" />
+    <ClCompile Include="SavedDataManager.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="LevelEngine\Enemies\Bosses\Aquatis\AquatisCrack.h" />
+    <ClInclude Include="LevelEngine\Enemies\Bosses\Aquatis\AquatisStalactite.h" />
+    <ClInclude Include="LevelEngine\Enemies\Bosses\Aquatis\AquatisTentacle.h" />
+    <ClInclude Include="LevelEngine\Enemies\Bosses\BaseBoss.h" />
+    <ClInclude Include="LevelEngine\Enemies\PunkRat.h" />
+    <ClInclude Include="LevelEngine\Objects\Cannons\SkullCannon.h" />
+    <ClInclude Include="LevelEngine\Objects\Cannons\TowerCannon.h" />
+    <ClInclude Include="LevelEngine\Objects\Elevators\PathElevator.h" />
+    <ClInclude Include="LevelEngine\Objects\Elevators\StartElevator.h" />
+    <ClInclude Include="LevelEngine\Objects\Elevators\TriggerElevator.h" />
+    <ClInclude Include="LevelEngine\InputController.h" />
+    <ClInclude Include="LevelEngine\Objects\Player\Inventory.h" />
+    <ClInclude Include="LevelEngine\Objects\Player\InvincibilityComponent.h" />
+    <ClInclude Include="LevelEngine\Objects\Projectiles\CannonBall.h" />
+    <ClInclude Include="LevelEngine\Objects\Projectiles\CrabBomb.h" />
+    <ClInclude Include="LevelEngine\Objects\Projectiles\LavahandProjectile.h" />
+    <ClInclude Include="LevelEngine\Objects\Projectiles\MercatTridentProjectile.h" />
+    <ClInclude Include="LevelEngine\Objects\Projectiles\RatBomb.h" />
+    <ClInclude Include="LevelEngine\Objects\Projectiles\SirenScream.h" />
+    <ClInclude Include="LevelEngine\Objects\Projectiles\TProjectile.h" />
+    <ClInclude Include="ScreenEngines\AdaptiveImage.h" />
+    <ClInclude Include="ScreenEngines\LevelEndEngine\LevelEndEngineHelper.h" />
+    <ClInclude Include="ScreenEngines\LevelEndEngine\LevelEndEngineState.h" />
+    <ClInclude Include="LevelEngine\ActionPlane.h" />
+    <ClInclude Include="AssetsManagers\AnimationsManager.h" />
+    <ClInclude Include="AssetsManagers\AssetsManager.h" />
+    <ClInclude Include="AssetsManagers\PathManager.h" />
+    <ClInclude Include="LevelEngine\CheatsManager.h" />
+    <ClInclude Include="LevelEngine\ClawLevelEngine.h" />
+    <ClInclude Include="LevelEngine\ClawLevelEngineState.h" />
+    <ClInclude Include="LevelEngine\Enemies\BaseEnemy.h" />
+    <ClInclude Include="LevelEngine\Enemies\BearSailor.h" />
+    <ClInclude Include="LevelEngine\Enemies\Bosses\Aquatis\Aquatis.h" />
+    <ClInclude Include="LevelEngine\Enemies\Bosses\Gabriel\DeadGabriel.h" />
+    <ClInclude Include="LevelEngine\Enemies\Bosses\Gabriel\GabrielBomb.h" />
+    <ClInclude Include="LevelEngine\Enemies\Bosses\Gabriel\GabrielRedTailPirate.h" />
+    <ClInclude Include="LevelEngine\Enemies\Bosses\LordOmar\LordOmarProjectile.h" />
+    <ClInclude Include="LevelEngine\Enemies\Bosses\LordOmar\LordOmarShield.h" />
+    <ClInclude Include="LevelEngine\Enemies\Bosses\Marrow\MarrowStates.h" />
+    <ClInclude Include="LevelEngine\Enemies\Chameleon.h" />
+    <ClInclude Include="LevelEngine\Enemies\CrazyHook.h" />
+    <ClInclude Include="LevelEngine\Enemies\CutThroat.h" />
+    <ClInclude Include="LevelEngine\Enemies\EnemyTools.h" />
+    <ClInclude Include="LevelEngine\Enemies\Fish.h" />
+    <ClInclude Include="LevelEngine\Enemies\Bosses\Gabriel\Gabriel.h" />
+    <ClInclude Include="LevelEngine\Enemies\HermitCrab.h" />
+    <ClInclude Include="LevelEngine\Enemies\Bosses\Katherine.h" />
+    <ClInclude Include="LevelEngine\Enemies\Bosses\LeRauxe.h" />
+    <ClInclude Include="LevelEngine\Enemies\Bosses\LordOmar\LordOmar.h" />
+    <ClInclude Include="LevelEngine\Enemies\Bosses\Marrow\Marrow.h" />
+    <ClInclude Include="LevelEngine\Enemies\Mercat.h" />
+    <ClInclude Include="LevelEngine\Enemies\Officer.h" />
+    <ClInclude Include="LevelEngine\Enemies\PegLeg.h" />
+    <ClInclude Include="LevelEngine\Enemies\Rat.h" />
+    <ClInclude Include="LevelEngine\Enemies\Bosses\RedTail.h" />
+    <ClInclude Include="LevelEngine\Enemies\RedTailPirate.h" />
+    <ClInclude Include="LevelEngine\Enemies\RobberThief.h" />
+    <ClInclude Include="LevelEngine\Enemies\Seagull.h" />
+    <ClInclude Include="LevelEngine\Enemies\Siren.h" />
+    <ClInclude Include="LevelEngine\Enemies\Soldier.h" />
+    <ClInclude Include="LevelEngine\Enemies\TigerGuard.h" />
+    <ClInclude Include="LevelEngine\Enemies\TownGuard.h" />
+    <ClInclude Include="LevelEngine\Enemies\Bosses\Wolvington.h" />
+    <ClInclude Include="GameMainApp.h" />
+    <ClInclude Include="LevelEngine\GlobalObjects.h" />
+    <ClInclude Include="LevelEngine\LevelHUD.h" />
+    <ClInclude Include="LevelEngine\LevelPlane.h" />
+    <ClInclude Include="ScreenEngines\CreditsEngine.h" />
+    <ClInclude Include="ScreenEngines\MenuEngine\HierarchicalMenu.h" />
+    <ClInclude Include="ScreenEngines\LevelEndEngine\LevelEndEngine.h" />
+    <ClInclude Include="LevelEngine\Objects\Player\PowerupSparkles.h" />
+    <ClInclude Include="ScreenEngines\LevelLoadingEngine.h" />
+    <ClInclude Include="ScreenEngines\BackgroundImage.h" />
+    <ClInclude Include="ScreenEngines\MenuEngine\MenuEngine.h" />
+    <ClInclude Include="ScreenEngines\MenuEngine\MenuItem.h" />
+    <ClInclude Include="ScreenEngines\MenuEngine\MenuSlider.h" />
+    <ClInclude Include="ScreenEngines\OpeningScreenEngine.h" />
+    <ClInclude Include="ScreenEngines\ScreenEngine.h" />
+    <ClInclude Include="LevelEngine\LevelObjectsFactory.h" />
+    <ClInclude Include="LevelEngine\Objects\ActionPlaneMessage.h" />
+    <ClInclude Include="LevelEngine\Objects\AmbientSound.h" />
+    <ClInclude Include="LevelEngine\Objects\BaseCharacter.h" />
+    <ClInclude Include="LevelEngine\Objects\BasePlaneObject.h" />
+    <ClInclude Include="LevelEngine\Objects\Cannons\Cannon.h" />
+    <ClInclude Include="LevelEngine\Objects\Checkpoint.h" />
+    <ClInclude Include="LevelEngine\Objects\Projectiles\ClawProjectile.h" />
+    <ClInclude Include="LevelEngine\Objects\ConveyorBelt.h" />
+    <ClInclude Include="LevelEngine\Objects\CrabNest.h" />
+    <ClInclude Include="LevelEngine\Objects\Crate.h" />
+    <ClInclude Include="LevelEngine\Objects\DoNothing.h" />
+    <ClInclude Include="LevelEngine\Objects\Elevators\Elevator.h" />
+    <ClInclude Include="LevelEngine\Objects\Projectiles\EnemyProjectile.h" />
+    <ClInclude Include="LevelEngine\Objects\FloorSpike.h" />
+    <ClInclude Include="LevelEngine\Objects\GooVent.h" />
+    <ClInclude Include="LevelEngine\Objects\GroundBlower.h" />
+    <ClInclude Include="LevelEngine\Objects\Item.h" />
+    <ClInclude Include="LevelEngine\Objects\Laser.h" />
+    <ClInclude Include="LevelEngine\Objects\LavaHand.h" />
+    <ClInclude Include="LevelEngine\Objects\LavaMouth.h" />
+    <ClInclude Include="LevelEngine\Objects\OneTimeAnimation.h" />
+    <ClInclude Include="LevelEngine\Objects\Pegs.h" />
+    <ClInclude Include="LevelEngine\Objects\Player\Player.h" />
+    <ClInclude Include="LevelEngine\Objects\PowderKeg.h" />
+    <ClInclude Include="LevelEngine\Objects\Projectiles\Projectile.h" />
+    <ClInclude Include="LevelEngine\Objects\Rope.h" />
+    <ClInclude Include="LevelEngine\Objects\SoundTrigger.h" />
+    <ClInclude Include="LevelEngine\Objects\SpringBoard.h" />
+    <ClInclude Include="LevelEngine\Objects\Stalactite.h" />
+    <ClInclude Include="LevelEngine\Objects\Statue.h" />
+    <ClInclude Include="LevelEngine\Objects\TProjectilesShooter.h" />
+    <ClInclude Include="LevelEngine\Physics\PhysicsManager.h" />
+    <ClInclude Include="LevelEngine\Physics\QuadTree.h" />
+    <ClInclude Include="ScreenEngines\ScreenRelative.h" />
+    <ClInclude Include="SavedDataManager.h" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>
